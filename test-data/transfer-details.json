@@ -1,0 +1,12 @@
+{
+  "transactionType": "Transfer",
+  "amount": {
+    "min": 50,
+    "max": 1000
+  },
+  "accountNumber": {
+    "min": 1000000000,
+    "max": 9999999999
+  },
+  "description": "Test Transaction"
+}
